@@ -7,10 +7,10 @@
 4. Commit the upload to the `main` branch.
 5. Open the repository's **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then **Save**.
 6. Wait for GitHub to publish the site. The Pages panel will show its URL, usually `https://YOUR-USERNAME.github.io/training-logbook/`.
-7. Open that URL in Safari on the iPhone. Tap **Share → Add to Home Screen**.
+7. Open that URL on the iPhone and use the browser's **Add to Home Screen** option. Keep using the same Home Screen icon and exact site address.
 
 ## Data and privacy
-Workout data is stored in the browser's local storage on the device. It is not committed to GitHub or sent to the repository. However, this first prototype does not yet include cloud sync or backup/restore. Avoid clearing Safari website data until backup/export is added. The hosted app code is publicly viewable if the repository is public; your workout entries are not part of that code.
+Workout data is stored in browser storage on the device. It is not committed to GitHub or sent to the repository. There is no cloud sync. Use Program → Backup & storage → Export backup regularly. Restore a JSON backup from the same panel. Restoring replaces the data currently on the device. Avoid clearing website data unless you have a recent backup. The hosted app code is publicly viewable if the repository is public; your workout entries are not part of that code.
 
 ## Current features
 - Starter exercise bank based on the listed home equipment.
@@ -19,6 +19,7 @@ Workout data is stored in the browser's local storage on the device. It is not c
 - Add/remove sets during a workout; new sets copy the preceding set's values.
 - Prefill from most recent performance where available.
 - Exercise-specific history and session history.
-- Installable PWA metadata and basic offline caching.
+- Installable PWA metadata and versioned service-worker caching.
+- JSON export and restore, plus a storage diagnostic that reports the app address, standalone status, write/read test, and saved-record counts.
 
-This is an early prototype. Data export/import, cloud sync, richer charts, and more robust data protection remain future improvements.
+The diagnostic is local to this device; it does not upload data. Export backups regularly and keep them somewhere safe.
